@@ -229,7 +229,7 @@ Make sure the following tools are installed:
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/tarun11845/Campus-book.git
+git clone https://github.com/bharath-h/Campus-book-main/tree/main/Campus-book-main
 
 cd Campus-book
 ```
@@ -486,9 +486,9 @@ CampusBook aims to:
 
 ## 👨‍💻 Author
 
-**Tarun Kumar**
+**Bharath**
 
-GitHub: [@tarun11845](https://github.com/tarun11845)
+GitHub: [@bharath-h]()
 
 ---
 
