@@ -1,4 +1,4 @@
-# 🏟️ CampusBook – Smart Campus Sports Facility Booking System
+#  CampusBook – Smart Campus Sports Facility Booking System
 
 **CampusBook** is a full-stack web application designed to simplify the management and reservation of sports facilities within a college campus. It provides students with an easy-to-use platform to discover sports facilities, check real-time slot availability, book sessions, and manage their reservations.
 
@@ -8,9 +8,9 @@ Built with **React.js, Node.js, Express.js, and MongoDB**, CampusBook focuses on
 
 ---
 
-## ✨ Key Features
+##  Key Features
 
-### 👨‍🎓 Student Features
+###  Student Features
 
 - **Secure Authentication:** Register and log in using securely hashed passwords.
 - **Browse Sports Facilities:** Explore available sports facilities across the campus.
@@ -21,7 +21,7 @@ Built with **React.js, Node.js, Express.js, and MongoDB**, CampusBook focuses on
 - **Gender-Based Access:** Access facilities and slots according to their gender restrictions.
 - **Responsive Interface:** Access the application from desktops, tablets, and mobile devices.
 
-### 🛡️ Admin Features
+###  Admin Features
 
 - **Admin Authentication:** Dedicated administrator login and access.
 - **Facility Management:** Create, update, and manage sports facilities.
@@ -30,7 +30,7 @@ Built with **React.js, Node.js, Express.js, and MongoDB**, CampusBook focuses on
 - **Booking Monitoring:** Monitor reservations and slot occupancy.
 - **Administrative Control:** Manage facility availability and existing bookings.
 
-### 🔐 Security & Reliability
+###  Security & Reliability
 
 - JWT-based authentication.
 - Password hashing using bcrypt.
@@ -43,7 +43,7 @@ Built with **React.js, Node.js, Express.js, and MongoDB**, CampusBook focuses on
 
 ---
 
-## 🛠️ Technology Stack
+##  Technology Stack
 
 | Category | Technologies |
 |---|---|
@@ -59,7 +59,7 @@ Built with **React.js, Node.js, Express.js, and MongoDB**, CampusBook focuses on
 
 ---
 
-## 🏗️ System Architecture
+##  System Architecture
 
 CampusBook follows a three-tier architecture that separates the presentation layer, application logic, and database layer.
 
@@ -115,7 +115,7 @@ CampusBook follows a three-tier architecture that separates the presentation lay
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 ```text
 Campus-book/
@@ -159,7 +159,7 @@ Campus-book/
 
 ---
 
-## 🗄️ Database Design
+##  Database Design
 
 CampusBook uses MongoDB as its database and Mongoose as its Object Data Modeling (ODM) library.
 
@@ -215,7 +215,7 @@ Typical information includes:
 
 ---
 
-## ⚙️ Installation and Setup
+##  Installation and Setup
 
 ### Prerequisites
 
@@ -319,7 +319,7 @@ npm run dev
 
 ---
 
-## 🌐 Application Access
+##  Application Access
 
 | Application | URL |
 |---|---|
@@ -329,7 +329,7 @@ npm run dev
 
 ---
 
-## 🔄 How CampusBook Works
+##  How CampusBook Works
 
 ### Student Workflow
 
@@ -400,7 +400,7 @@ The transaction ensures that concurrent booking operations are handled consisten
 
 ---
 
-## 🔑 Authentication and Authorization
+##  Authentication and Authorization
 
 CampusBook implements JWT-based authentication to secure communication between the frontend and backend.
 
@@ -430,7 +430,7 @@ CampusBook implements JWT-based authentication to secure communication between t
 
 ---
 
-## 📸 Screenshots
+##  Screenshots
 
 Add screenshots of your application here to demonstrate its functionality.
 
@@ -454,8 +454,7 @@ Example:
 ```
 
 ---
-
-## 🚀 Future Enhancements
+# Future Enhancements
 
 Potential improvements for future versions include:
 
@@ -471,7 +470,7 @@ Potential improvements for future versions include:
 
 ---
 
-## 🎯 Project Objectives
+##  Project Objectives
 
 CampusBook aims to:
 
@@ -484,11 +483,11 @@ CampusBook aims to:
 
 ---
 
-## 👨‍💻 Author
+##  Author
 
 **Bharath**
 
-GitHub: [@bharath-h]()
+GitHub: [@bharath-h](https://github.com/bharath-h)
 
 ---
 
@@ -498,4 +497,4 @@ This project is available under the license specified in the repository.
 
 ---
 
-⭐ If you find this project useful, consider giving the repository a star!
+ If you find this project useful, consider giving the repository a star!
