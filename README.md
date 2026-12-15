@@ -36,7 +36,7 @@ MongoDB
 npm
 Installation
 1. Clone the Repository
-git clone https://github.com/tarun11845/Campus-book.git
+git clone https://github.com/bharath-h/Campus-book-main/tree/main/Campus-book-main
 cd Campus-book
 2. Install Dependencies
 Install the root, backend, and frontend dependencies:
